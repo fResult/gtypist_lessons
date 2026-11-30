@@ -2744,15 +2744,15 @@ B:From "The Elements of Programming Style" Book
 
 *:ELEM_P_1
 I:[1]
-S:Write clearly -- don't be too clever.
+S:เขียนให้ชัดเจน อย่าเล่นท่ายากเกินจำเป็น
 
 *:ELEM_P_2
 I:[2]
-S:Say what you mean, simply and directly.
+S:สื่อความตั้งใจออกมา ให้เรียบง่ายและตรงไปตรงมา
 
 *:ELEM_P_3
 I:[3]
-S:Use library functions whenever feasible.
+S:เลือกใช้ (standard) library function ทุกครั้งที่ทำได้
 
 *:ELEM_P_4
 I:[4]
