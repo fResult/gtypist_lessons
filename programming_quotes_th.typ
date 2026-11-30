@@ -23,7 +23,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 10/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2765,23 +2765,25 @@ S:เขียนให้ชัดเจน อย่ายอมเสีย�
 
 *:ELEM_P_6
 I:[6]
-S:Let the machine do the dirty work.
+S:ปล่อยให้คอมพิวเตอร์จัดการงานถึกแทนเรา
 
 *:ELEM_P_7
 I:[7]
-S:Replace repetitive expressions by calls to common functions.
+S:จงเปลี่ยน expression ที่เขียนซ้ำๆ ไปเป็นการเรียกใช้ common function
 
 *:ELEM_P_8
-I:[8]
-S:Parenthesize to avoid ambiguity.
+I:[8] แม้คอมไพเลอร์จะรู้ลำดับเครื่องหมาย (เช่น คูณหาร หรือยกกำลัง) แต่คนอ่านอาจสับสน
+ :การใส่วงเล็บจัดกลุ่มให้ชัด ช่วยให้ทั้งคนอ่านและคอมไพเลอร์เข้าใจตรงกันโดยไม่ต้องเดา
+S:จงใส่วงเล็บครอบ expression เพื่อหลีกเลี่ยงความกำกวม
 
 *:ELEM_P_9
 I:[9]
-S:Choose variable names that won't be confused.
+S:จงเลือกตั้งชื่อตัวแปรให้แตกต่างกันชัดเจน ไม่ชวนสับสน
 
 *:ELEM_P_10
-I:[10]
-S:Avoid unnecessary branches.
+I:[10] branch ในที่นี้คือทางแยกเงื่อนไข (เช่น if-else หรือการกระโดดข้ามบรรทัด)
+ :หากทำเงื่อนไขให้ตรงไปตรงมาได้ จะช่วยลดทางแยกซับซ้อนและอ่านโค้ดตามได้ง่ายขึ้น
+S:จงหลีกเลี่ยงการสร้าง branch เงื่อนไขที่ไม่จำเป็น
 
 *:ELEM_P_11
 I:[11]
