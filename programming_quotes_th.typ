@@ -2755,12 +2755,13 @@ I:[3]
 S:เลือกใช้ (standard) library function ทุกครั้งที่ทำได้
 
 *:ELEM_P_4
-I:[4]
-S:Avoid too many temporary variables.
+I:[4] temporary variable คือตัวแปรพักค่าระหว่างทาง (เช่น temp, t1) ที่สร้างมา
+ :รับค่าสั้นๆ แทนการเขียนนิพจน์ตรงๆ พอมีเยอะโค้ดจะรกและเสี่ยงนำมาใช้ซ้ำจนค่าเพี้ยน
+S:หลีกเลี่ยงการใช้ temporary variable ที่มากเกินไป
 
 *:ELEM_P_5
 I:[5]
-S:Write clearly -- don't sacrifice clarity for efficiency.
+S:เขียนให้ชัดเจน อย่ายอมเสียความชัดเจนเพื่อแลกกับ efficiency
 
 *:ELEM_P_6
 I:[6]
