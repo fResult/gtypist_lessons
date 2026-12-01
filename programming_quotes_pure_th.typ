@@ -2,6 +2,7 @@
 # Inspired by built-in S2 lesson
 #
 # This lesson was written by Dave Rawitat Pulam
+# Translated into pure Thai by Sila Setthakan-anan (intended for Manoonchai layout: https://learn.manoonchai.com/)
 #
 
 # The main menu
@@ -23,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 10/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 14/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2786,21 +2787,24 @@ I:[10] ทางแยกเงื่อนไข หรือ branch (เช่
 S:จงหลีกเลี่ยงการสร้างทางแยกเงื่อนไขที่ไม่จำเป็น
 
 *:ELEM_P_11
-I:[11]
-S:If a logical expression is hard to understand, try transforming it.
+I:[11] เงื่อนไขที่ซ้อน NOT, AND, OR หลายชั้นมักทำให้อ่านตามและตีความได้ยาก
+ :ลองใช้กฎตรรกศาสตร์ (เช่น กฎของเดอมอร์แกน) จัดรูปใหม่ให้เป็นเงื่อนไขที่ตรงไปตรงมา
+S:ถ้าเงื่อนไขทางตรรกะเข้าใจยาก ลองจัดรูปใหม่ให้อ่านง่ายขึ้น
 
 *:ELEM_P_12
-I:[12]
-S:Choose a data representation that makes the program simple.
+I:[12] การเลือกโครงสร้างและวิธีแทนค่าข้อมูลที่ดี
+ :ช่วยตัดทางแยก if-else, loop ที่ซับซ้อนทิ้งไปได้มหาศาล และทำให้โค้ดสั้นลงอย่างชัดเจน
+S:จงเลือกโครงสร้างและรูปแบบข้อมูล ที่ทำให้โปรแกรมเรียบง่าย
 
 *:ELEM_P_13
 I:[13]
-S:Write first in easy-to-understand pseudo language; then translate into
- :whatever language you have to use.
+S:จงร่างแนวคิดด้วยภาษาที่เข้าใจง่ายก่อน
+ :แล้วค่อยแปลงเป็นภาษาโปรแกรมที่ต้องใช้จริง
 
 *:ELEM_P_14
-I:[14]
-S:Modularize.  Use procedures and functions.
+I:[14] การทำโค้ดให้เป็นโมดูล คือการซอยโปรแกรมใหญ่ให้เป็นส่วนย่อยที่จัดการแยกกันได้
+ :ในยุคปัจจุบันทั้ง procedure (ไม่คืนค่า) และ function ต่างคือฟังก์ชันย่อยหรือเมธอดนั่นเอง
+S:จงแบ่งโปรแกรมออกเป็นโมดูลย่อย ด้วยการแยกเขียนเป็นโพรซีเยอร์และฟังก์ชัน
 
 *:ELEM_P_15
 I:[15]
