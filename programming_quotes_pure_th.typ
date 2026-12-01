@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 14/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 15/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2807,8 +2807,9 @@ I:[14] การทำโค้ดให้เป็นโมดูล คือ
 S:จงแบ่งโปรแกรมออกเป็นโมดูลย่อย ด้วยการแยกเขียนเป็นโพรซีเยอร์และฟังก์ชัน
 
 *:ELEM_P_15
-I:[15]
-S:Avoid gotos completely if you can keep the program readable.
+I:[15] แก่นคือ "ความอ่านง่ายสำคัญกว่าการยึดกฎแบบหัวชนฝา" หากการฝืนเลี่ยงคำสั่ง
+ :กระโดดหรือการออกลูปก่อนกำหนด ทำให้ต้องสร้างตัวแปร flag ซับซ้อนจนโค้ดรก ทำให้ได้ไม่คุ้มเสีย
+S:จงเลี่ยงคำสั่งกระโดดข้ามบรรทัดอย่างโกทู ตราบใดที่ยังเขียนโค้ดให้อ่านง่ายได้
 
 *:ELEM_P_16
 I:[16]
