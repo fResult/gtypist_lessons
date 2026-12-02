@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 15/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 20/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2813,24 +2813,29 @@ I:[15] แก่นคือ "ความอ่านง่ายสำคั�
 S:จงหลีกเลี่ยงการใช้ goto ไปเลย ตราบใดที่ยังทำให้โปรแกรมอ่านเข้าใจง่ายได้
 
 *:ELEM_P_16
-I:[16]
-S:Don't patch bad code -- rewrite it.
+I:[16] คำว่า patch ในที่นี้หมายถึงการ "ปะผุ" หรือแปะเงื่อนไขแก้ปัญหาเฉพาะหน้าทับลงไป
+ :หากโครงสร้างเดิมของโค้ดพังตั้งแต่ต้น การรื้อเขียนหรือออกแบบใหม่ย่อมดีกว่าการตามปะซ่อม
+S:อย่ามัวแต่ patch โค้ดที่แย่ จงเขียนมันขึ้นมาใหม่
 
 *:ELEM_P_17
-I:[17]
-S:Write and test a big program in small pieces.
+I:[17] เมื่อโค้ดส่วนย่อยถูกเขียนและทดสอบจนมั่นใจว่าทำงานถูกต้องแล้ว เราจะไม่ต้องพะวงกับ
+ :ไส้ในของมันอีก ซึ่งเป็นรากฐานของการเขียน Unit Test และทยอยสร้างระบบทีละส่วนย่อย
+S:จงเขียนและทดสอบโปรแกรมขนาดใหญ่ โดยแบ่งทำทีละส่วนย่อย
 
 *:ELEM_P_18
-I:[18]
-S:Use recursive procedures for recursively-defined data structures.
+I:[18] โครงสร้างข้อมูลที่นิยามซ้อนตัวเอง (เช่น Tree, AST, JSON ซ้อนกันหลายชั้น)
+ :เหมาะกับฟังก์ชัน recursive เพราะ Call Stack จะช่วยจำทางย้อนกลับให้อัตโนมัติ
+S:จงใช้ recursive procedure กับโครงสร้างข้อมูลที่นิยามแบบ recursive
 
 *:ELEM_P_19
-I:[19]
-S:Test input for plausibility and validity.
+I:[19] นอกจากตรวจสอบความถูกต้องตามรูปแบบ (validity เช่น อายุต้องเป็นเลขบวก) แล้วต้องตรวจสอบความ
+ :สมเหตุสมผลในโลกจริงด้วย (plausibility เช่น กรอกองศาเซลเซียสเป็น 98.6 เพราะจำสับสนกับฟาเรนไฮต์)
+S:จงตรวจสอบค่า input ทั้งความสมเหตุสมผลและความถูกต้อง
 
 *:ELEM_P_20
-I:[2]
-S:Make sure input doesn't violate limits of the program.
+I:[20] ต้องดักขนาดและขอบเขตของ input เสมอ (เช่น จำนวนข้อมูลไม่เกินขนาด Array
+ :หรือความยาวไม่เกิน Buffer และ Payload limit) เพื่อไม่ให้ข้อมูลล้นจนโปรแกรมพัง
+S:จงตรวจสอบให้แน่ใจว่าค่า input จะไม่เกินขีดจำกัดของโปรแกรม
 
 *:ELEM_P_21
 I:[21]
