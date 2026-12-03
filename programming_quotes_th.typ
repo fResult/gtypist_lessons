@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 20/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 22/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2838,8 +2838,9 @@ I:[20] ต้องดักขนาดและขอบเขตของ inp
 S:จงตรวจสอบให้แน่ใจว่าค่า input จะไม่เกินขีดจำกัดของโปรแกรม
 
 *:ELEM_P_21
-I:[21]
-S:Terminate input by end-of-file marker, not by count.
+I:[21] สิ่งใดที่โปรแกรมตรวจจับจุดสิ้นสุดเองได้ อย่าบังคับให้มนุษย์ต้องนับมาบอก
+ :เพราะทุกครั้งที่ข้อมูลถูกเพิ่มหรือลบ ตัวเลขที่คนระบุไว้มักกลายเป็นจุดที่พังเสมอ
+S:จงจบการรับค่า input ด้วย end-of-file marker ไม่ใช่ด้วยการระบุจำนวนนับ
 
 *:ELEM_P_22
 I:[22]
