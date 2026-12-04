@@ -17,7 +17,7 @@ M:"The Programming Quotes series contains the following lessons"
  :GENERAL_6     "General Wisdoms #6             As the name said"
  :GENERAL_7     "General Wisdoms #7             As the name said, again"
  :PHILOSOPHY    "Philosophy of Computing        Man, Mind, Machine, etc"
- :PHILOSOPHY_2  "Philosophy of Computing #2     Continuation from aboove"
+ :PHILOSOPHY_2  "Philosophy of Computing #2     Continuation from above"
  :MACHINE_INT   "Machine Intelligence           Machine, Artificial, and Intelligence in General"
  :SW_ENG        "Software Engineering           Some thoughts on Software Dev/Eng"
  :SW_ENG_2      "Software Engineering #2        Continuation of the above"
@@ -2843,8 +2843,9 @@ I:[21] สิ่งใดที่โปรแกรมตรวจจับจ�
 S:จงจบการรับค่า input ด้วย end-of-file marker ไม่ใช่ด้วยการระบุจำนวนนับ
 
 *:ELEM_P_22
-I:[22]
-S:Identify bad input; recover if possible.
+I:[22] เมื่อเจอข้อมูลที่ผิดพลาด อย่าปล่อยผ่านเงียบๆ และอย่าเพิ่งสั่งให้โปรแกรมหยุดทันที
+ :แต่จงแจ้งให้ชัดว่าข้อมูลใดผิด แล้วข้ามหรือจัดการให้ระบบทำงานต่อไปได้หากทำได้
+S:จงตรวจจับค่า input ที่ผิดพลาด และพยายาม recover ให้ทำงานต่อได้
 
 *:ELEM_P_23
 I:[23]
@@ -2857,6 +2858,9 @@ S:Use uniform input formats.
 *:ELEM_P_25
 I:[25]
 S:Make input easy to proofread.
+
+#chat อยู่นี่:
+#https://vertexaisearch.cloud.google/us/home/cid/7d173a41-f9ba-4dd1-9c8f-37469075e84e/r/session/8893368080578086671?csesidx=1731751667
 
 *:ELEM_P_26
 I:[26]
