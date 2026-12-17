@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 23/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 25/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2823,7 +2823,7 @@ I:[17] เมื่อโค้ดส่วนย่อยถูกเขีย�
 S:จงเขียนและทดสอบโปรแกรมขนาดใหญ่ โดยแบ่งทำทีละส่วนย่อย
 
 *:ELEM_P_18
-I: โครงสร้างข้อมูลที่นิยามซ้อนตัวเอง (เช่น Tree, AST, JSON ซ้อนกันหลายชั้น)
+I:[18] โครงสร้างข้อมูลที่นิยามซ้อนตัวเอง (เช่น Tree, AST, JSON ซ้อนกันหลายชั้น)
  :เหมาะกับฟังก์ชันรีเคอร์ซีฟ เพราะ Call Stack จะช่วยจำทางย้อนกลับให้อัตโนมัติ
 S:จงใช้ฟังก์ชันแบบรีเคอร์ซีฟ กับโครงสร้างข้อมูลที่นิยามแบบรีเคอร์ซีฟ
 
@@ -2853,12 +2853,14 @@ I:[23] อย่าบังคับให้คนต้องจำรหั�
 S:จงทำให้อินพุตเตรียมได้ง่าย และทำให้เอาต์พุตสื่อความหมายได้ในตัวเอง
 
 *:ELEM_P_24
-I:[24]
-S:Use uniform input formats.
+I:[24] การกำหนดรูปแบบและลำดับข้อมูลขาเข้าให้สม่ำเสมอเหมือนกันทั่วทั้งระบบ
+ :ช่วยให้ผู้ใช้ไม่ต้องคอยจำกฎแยกย่อยหรือสลับวิธีเตรียมข้อมูลไปมาจนเกิดความผิดพลาด
+S:จงใช้รูปแบบอินพุตที่เป็นมาตรฐานเดียวกัน
 
 *:ELEM_P_25
-I:[25]
-S:Make input easy to proofread.
+I:[25] ข้อมูลที่จัดวางติดกันเป็นพรืดหรือซับซ้อนเกินไปจะทำให้คนป้อนไล่สายตาหาจุดพิมพ์ผิดได้ยาก
+ :จึงควรออกแบบโครงสร้างข้อมูลขาเข้าให้คนอ่านทวนและตรวจสอบด้วยตาเปล่าได้สะดวก
+S:จงทำให้อินพุตอ่านตรวจทานได้ง่าย
 
 *:ELEM_P_26
 I:[26]
