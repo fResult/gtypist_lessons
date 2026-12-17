@@ -17,14 +17,14 @@ M:"The Programming Quotes series contains the following lessons"
  :GENERAL_6     "General Wisdoms #6             As the name said"
  :GENERAL_7     "General Wisdoms #7             As the name said, again"
  :PHILOSOPHY    "Philosophy of Computing        Man, Mind, Machine, etc"
- :PHILOSOPHY_2  "Philosophy of Computing #2     Continuation from aboove"
+ :PHILOSOPHY_2  "Philosophy of Computing #2     Continuation from above"
  :MACHINE_INT   "Machine Intelligence           Machine, Artificial, and Intelligence in General"
  :SW_ENG        "Software Engineering           Some thoughts on Software Dev/Eng"
  :SW_ENG_2      "Software Engineering #2        Continuation of the above"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 22/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 23/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2843,12 +2843,14 @@ I:[21] สิ่งใดที่โปรแกรมตรวจจับจ�
 S:จงจบการรับค่า input ด้วย end-of-file marker ไม่ใช่ด้วยการระบุจำนวนนับ
 
 *:ELEM_P_22
-I:[22]
-S:Identify bad input; recover if possible.
+I:[22] เมื่อเจอข้อมูลที่ผิดพลาด อย่าปล่อยผ่านเงียบๆ และอย่าเพิ่งสั่งให้โปรแกรมหยุดทันที
+ :แต่จงแจ้งให้ชัดว่าข้อมูลใดผิด แล้วข้ามหรือจัดการให้ระบบทำงานต่อไปได้หากทำได้
+S:จงตรวจจับค่า input ที่ผิดพลาด และพยายาม recover ให้ทำงานต่อได้
 
 *:ELEM_P_23
-I:[23]
-S:Make input easy to prepare and output self-explanatory.
+I:[23] อย่าบังคับให้คนต้องจำรหัสตัวเลขแทนชื่อที่มีความหมายตอนเตรียมข้อมูลขาเข้า
+ :และผลลัพธ์ที่ดีต้องมีคำกำกับชัดเจน จนคนอ่านเข้าใจได้ทันทีโดยไม่ต้องไปเปิดดูโค้ด
+S:จงทำให้ input เตรียมได้ง่าย และทำให้ output สื่อความหมายได้ในตัวเอง
 
 *:ELEM_P_24
 I:[24]
