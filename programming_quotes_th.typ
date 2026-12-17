@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 25/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 26/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2858,13 +2858,14 @@ I:[24] การกำหนดรูปแบบและลำดับข้�
 S:จงใช้รูปแบบ input ที่เป็นมาตรฐานเดียวกัน
 
 *:ELEM_P_25
-I:[25] ข้อมูลที่จัดวางติดกันเป็นพรืดหรือซับซ้อนเกินไปจะทำให้คนป้อนไล่สายตาหาจุดพิมพ์ผิดได้ยาก
- :จึงควรออกแบบโครงสร้างข้อมูลขาเข้าให้คนอ่านทวนและตรวจสอบด้วยตาเปล่าได้สะดวก
+I:[25] อย่าอัดวันที่+สาขา+สินค้า+ยอดเงินติดกัน (202612170489500) จนตาลาย
+ :ควรเว้นวรรคหรือมีตัวคั่นให้ชัด (2026-12-17-04-89-500) จะได้ตรวจจุดผิดง่าย
 S:จงทำให้ input อ่านตรวจทานได้ง่าย
 
 *:ELEM_P_26
-I:[26]
-S:Use self-identifying input.  Allow defaults.  Echo both on output.
+I:[26] ปัจจุบันคือแนวคิด Named Arguments (เช่น key=value) ที่ช่วยให้ไม่ต้องจำลำดับและละค่าได้
+ :ส่วนผลลัพธ์ควรแสดงทวนทั้งค่าที่ป้อนและค่า default ที่ใช้ เพื่อให้รู้บริบทการทำงานครบถ้วน
+S:จงใช้ input ที่ระบุชื่อกำกับ รองรับค่า default และแสดงค่าทั้งคู่ออกทาง output
 
 *:ELEM_P_27
 I:[27]
