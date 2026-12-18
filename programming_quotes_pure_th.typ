@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 26/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 30/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2868,20 +2868,24 @@ I:[26] ปัจจุบันคือแนวคิด Named Arguments (เ�
 S:จงใช้อินพุตที่ระบุชื่อกำกับ รองรับค่าดีฟอลต์ และแสดงค่าทั้งคู่ออกทางเอาต์พุต
 
 *:ELEM_P_27
-I:[27]
-S:Make sure all variables are initialized before use.
+I:[27] อย่าปล่อยให้ตัวแปรหรือสถานะค้างอยู่ในรูปว่างเปล่า (undefined/null) ก่อนนำไปใช้งาน
+ :ควรประกาศพร้อมกำหนดค่าเริ่มต้นทันที และลดการแก้ค่าตัวแปรซ้ำไปมา (Mutable state) ให้มากที่สุด
+S:จงตรวจสอบให้แน่ใจว่า ตัวแปรทั้งหมดถูกกำหนดค่าเริ่มต้นก่อนนำมาใช้งาน
 
 *:ELEM_P_28
-I:[28]
-S:Don't stop at one bug.
+I:[28] bug มักไม่ได้อยู่โดดเดี่ยว เมื่อเจอจุดผิดพลาดแรกอย่าเพิ่งรีบดีใจแล้วปิดงานทันที
+ :ควรไล่ตรวจ code รอบข้างและจุดที่เขียนรูปแบบเดียวกันด้วย เพราะมักมี bug อื่นซ่อนอยู่ใกล้ๆ เสมอ
+S:อย่าหยุดทันทีที่เจอบั๊กแรก
 
 *:ELEM_P_29
-I:[29]
-S:Use debugging compilers.
+I:[29] ในยุคปัจจุบันคือการเปิดโหมดตรวจสอบเข้มงวดของคอมไพเลอร์ (เช่น Strict mode)
+ :ควบคู่กับ Linter, Type checker และ Debugger เพื่อดักข้อผิดพลาดให้เครื่องช่วยจับแทนตาคน
+S:จงใช้คอมไพเลอร์ที่ช่วยดีบั๊ก
 
 *:ELEM_P_30
-I:[30]
-S:Watch out for off-by-one errors.
+I:[30] ข้อผิดพลาดที่เกินหรือขาดไป 1 (off-by-one) มักเกิดจากการสับสนระหว่าง < กับ <=
+ :index เริ่มที่ 0 หรือ 1 และขอบเขตข้อมูล เช่น การแบ่งหน้า (Pagination) หรือช่วงวันที่
+S:จงระวังข้อผิดพลาดจากการนับเกินหรือขาดไปหนึ่ง
 
 *:ELEM_P_31
 I:[31]
