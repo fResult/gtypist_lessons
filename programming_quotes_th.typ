@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 30/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 31/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2888,8 +2888,9 @@ I:[30] ข้อผิดพลาดที่เกินหรือขาด�
 S:จงระวังข้อผิดพลาดแบบ off-by-one
 
 *:ELEM_P_31
-I:[31]
-S:Take care of branch the right way on equality.
+I:[31] เวลาเขียนเงื่อนไขเปรียบเทียบ (< กับ <= หรือ > กับ >=) มักพลาดตรงจุดที่ค่าเท่ากันพอดี
+ :ต้องตรวจสอบ edge case ให้ชัวร์ (เช่น ยอดครบ 1000 หรือเหลือ 0) ว่าควรเข้า if หรือ else branch
+S:จงระวังให้เลือกเข้า branch ที่ถูกต้อง เมื่อค่าทั้งสองเท่ากันพอดี
 
 *:ELEM_P_32
 I:[32]
