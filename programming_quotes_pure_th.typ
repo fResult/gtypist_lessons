@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 31/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 32/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2893,8 +2893,9 @@ I:[31] เวลาเขียนเงื่อนไขเปรียบเ�
 S:จงระวังให้เลือกทางแยกเงื่อนไขที่ถูกต้อง เมื่อค่าเท่ากันพอดี
 
 *:ELEM_P_32
-I:[32]
-S:Be careful if a loop exits to the same place from the middle and the bottom.
+I:[32] เมื่อลูปมีทั้งทางออกกลางทาง (break) และทางออกท้ายลูปมาบรรจบกันที่ code จุดเดียว
+ :code ถัดไปมักเผลอตีความสถานะผิด จึงควรแยกจัดการกรณี "เจอแล้ว" กับ "วนหมดรอบ" ให้ขาดจากกัน
+S:จงระวังหากลูปออกจากกลางทางและท้ายสุด มาลงที่จุดเดียวกัน
 
 *:ELEM_P_33
 I:[33]
