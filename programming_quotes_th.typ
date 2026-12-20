@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 33/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 34/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2903,8 +2903,9 @@ I:[33] กรณีไม่มีข้อมูลต้องทำ (เช�
 S:จงตรวจสอบให้แน่ใจว่า code รับมือกรณีที่ไม่มีงานต้องทำได้อย่างราบรื่น
 
 *:ELEM_P_34
-I:[34]
-S:Test programs at their boundary values.
+I:[34] bug มักไม่ได้ซ่อนอยู่ในเคสปกติ แต่มักโผล่ตรง "จุดขอบเขต" ของข้อมูลเสมอ
+ :จึงควรทดสอบที่ค่าต่ำสุด ค่าสูงสุด ค่าว่าง ตัวแรก และตัวสุดท้าย ไม่ใช่แค่ค่ากลางทั่วไป
+S:จงทดสอบโปรแกรมที่ค่า boundary value
 
 *:ELEM_P_35
 I:[35]
