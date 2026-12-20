@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 32/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 33/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2898,8 +2898,9 @@ I:[32] เมื่อลูปมีทั้งทางออกกลาง�
 S:จงระวังหากลูปออกจากกลางทางและท้ายสุด มาลงที่จุดเดียวกัน
 
 *:ELEM_P_33
-I:[33]
-S:Make sure your code does "nothing" gracefully.
+I:[33] กรณีไม่มีข้อมูลต้องทำ (เช่น อาเรย์ว่าง [], สตริงว่าง "" หรือจำนวนเป็น 0)
+ :มักทำให้ code พังเพราะเผลออ่านตัวแรกหรือหารด้วย 0 จึงต้องรับมือให้จบอย่างราบรื่น
+S:จงตรวจสอบให้แน่ใจว่าโค้ดรับมือกรณีที่ไม่มีงานต้องทำได้อย่างราบรื่น
 
 *:ELEM_P_34
 I:[34]
