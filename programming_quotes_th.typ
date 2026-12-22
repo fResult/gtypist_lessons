@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 35/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 36/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2913,8 +2913,9 @@ I:[35] อย่าเชื่อใจผลลัพธ์เพียงเ�
 S:จงตรวจสอบคำตอบบางส่วนด้วยมือ
 
 *:ELEM_P_36
-I:[36]
-S:10.0 times 0.1 is hardly ever 1.0.
+I:[36] Floating point เก็บค่าเป็นฐานสอง จึงแทน 0.1 ไม่เป๊ะ (เช่น 0.1+0.2 != 0.3)
+ :งานที่ต้องแม่นยำอย่างเรื่องเงินจึงควรใช้ BigDecimal หรือเก็บเป็นจำนวนเต็ม (สตางค์)
+S:10.0 คูณ 0.1 แทบไม่เคยเท่ากับ 1.0
 
 *:ELEM_P_37
 I:[37]
