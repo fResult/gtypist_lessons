@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 36/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 37/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2918,8 +2918,9 @@ I:[36] Floating point เก็บค่าเป็นฐานสอง จึ
 S:10.0 คูณ 0.1 แทบไม่เคยเท่ากับ 1.0
 
 *:ELEM_P_37
-I:[37]
-S:7/8 is zero while 7.0/8.0 is not zero.
+I:[37] ในหลายภาษา (เช่น Java, C, Go, SQL) การหารจำนวนเต็มจะตัดเศษทศนิยมทิ้งเสมอ
+ :ทำให้ 7/8 ได้ 0 (เช่น คิดเปอร์เซ็นต์แล้วได้ 0) ต่างจาก 7.0/8.0 ที่ได้ 0.875
+S:7/8 เท่ากับศูนย์ ขณะที่ 7.0/8.0 ไม่เท่ากับศูนย์
 
 *:ELEM_P_38
 I:[38]
