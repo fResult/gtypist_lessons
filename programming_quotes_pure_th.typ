@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 37/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 41/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2923,20 +2923,24 @@ I:[37] ในหลายภาษา (เช่น Java, C, Go, SQL) การ�
 S:7 หาร 8 เท่ากับศูนย์ ขณะที่ 7.0 หาร 8.0 ไม่เท่ากับศูนย์
 
 *:ELEM_P_38
-I:[38]
-S:Don't compare floating point numbers solely for equality.
+I:[38] เพราะเลขทศนิยมแบบ Floating point มีเศษคลาดเคลื่อน (0.1+0.2 != 0.3) การเช็ก == ตรงๆ จึงมักพลาด
+ :ควรเทียบเป็นช่วง (<=, >=) หรือเช็กผลต่างไม่เกินค่าคลาดเคลื่อนที่ยอมรับ (epsilon)
+S:อย่าเปรียบเทียบเลขทศนิยมแบบโฟลต ด้วยการเช็กเท่ากันตรงๆ
 
 *:ELEM_P_39
-I:[39]
-S:Make it right before you make it faster.
+I:[39] ถ้าโปรแกรมทำงานผิด ต่อให้รันเร็วแค่ไหนก็ไม่มีประโยชน์ (แค่ได้คำตอบผิดเร็วขึ้น)
+ :จึงควรทำให้ตรรกะถูกต้องและทดสอบผ่านก่อน ค่อยวัดผลเพื่อปรับจูนความเร็วทีหลัง
+S:จงทำให้ถูกต้องก่อน ค่อยทำให้เร็วขึ้น
 
 *:ELEM_P_40
-I:[40]
-S:Make it fail-safe before you make it faster.
+I:[40] fail-safe ไม่ใช่การห้ามเกิดปัญหา แต่คือเมื่อพลาดแล้วระบบต้องหยุดในสถานะที่ปลอดภัย
+ :โดยไม่ทำข้อมูลพังหรือเสียหาย จึงห้ามตัดการเช็กความปลอดภัยทิ้งเพียงเพื่อรีดความเร็ว
+S:จงทำให้ปลอดภัยเมื่อเกิดข้อผิดพลาดก่อน ค่อยทำให้เร็วขึ้น
 
 *:ELEM_P_41
-I:[41]
-S:Make it clear before you make it faster.
+I:[41] code ที่อ่านชัดเจนและเรียบง่ายมีค่ากว่าความเร็วไม่กี่ไมโครวินาทีที่ได้จากท่ายาก
+ :และเมื่อ code ชัดเจนแล้ว การหาคอขวดเพื่อปรับจูนความเร็วทีหลังจะทำได้ง่ายและปลอดภัยกว่ามาก
+S:จงทำให้ชัดเจนก่อน ค่อยทำให้เร็วขึ้น
 
 *:ELEM_P_42
 I:[42]
