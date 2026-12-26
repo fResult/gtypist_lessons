@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 41/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 42/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2943,8 +2943,9 @@ I:[41] code ที่อ่านชัดเจนและเรียบง�
 S:จงทำให้ชัดเจนก่อน ค่อยทำให้เร็วขึ้น
 
 *:ELEM_P_42
-I:[42]
-S:Don't sacrifice clarity for small gains in efficiency.
+I:[42] การยอมทำให้ code ซ่อนเจตนาหรืออ่านยากขึ้นเพื่อลดเวลารันเพียงเล็กน้อย มักไม่คุ้มค่า
+ :เพราะยิ่ง code คลุมเครือเท่าไร โอกาสตีความผิด ตรวจทานพลาด และเกิด bug แฝงก็ยิ่งสูงขึ้น
+S:อย่ายอมเสียความชัดเจน เพื่อแลกกับประสิทธิภาพที่เพิ่มขึ้นเพียงเล็กน้อย
 
 *:ELEM_P_43
 I:[43]
