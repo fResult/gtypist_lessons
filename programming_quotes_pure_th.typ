@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 43/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 45/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2953,12 +2953,14 @@ I:[43] คอมไพเลอร์และ JIT ยุคใหม่เก�
 S:ปล่อยให้คอมไพเลอร์จัดการปรับแต่งความเร็วพื้นฐานแทนเรา
 
 *:ELEM_P_44
-I:[44]
-S:Don't strain to re-use code; reorganize instead.
+I:[44] การฝืนยัด flag หรือ if เพิ่มเพื่อ reuse code มักสร้าง wrong abstraction ที่ดูแลยาก
+ :หากไม่เข้ากันจริง ควรจัดโครงสร้างใหม่ (Refactor) แยกส่วนร่วมให้ชัดแทนการฝืนใช้ซ้ำ
+S:อย่าดันทุรังนำโค้ดเดิมมาใช้ซ้ำ แต่จงจัดโครงสร้างใหม่แทน
 
 *:ELEM_P_45
-I:[45]
-S:Make sure special cases are truly special.
+I:[45] การแยก if ดักเคสพิเศษทั้งที่ตรรกะหลักทำได้อยู่แล้ว (เช่น ค่า 0, 1 ตัว, list ว่าง)
+ :มีแต่ทำให้ code รกและซับซ้อน ควรแยกเฉพาะเคสที่ตรรกะหลักจัดการไม่ได้จริงๆ เท่านั้น
+S:จงตรวจสอบให้แน่ใจว่า กรณีพิเศษที่แยกไว้ เป็นกรณีพิเศษจริงๆ
 
 *:ELEM_P_46
 I:[46]
