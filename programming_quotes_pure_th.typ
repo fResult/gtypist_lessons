@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 42/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 43/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2948,8 +2948,9 @@ I:[42] การยอมทำให้ code ซ่อนเจตนาหร�
 S:อย่ายอมเสียความชัดเจน เพื่อแลกกับประสิทธิภาพที่เพิ่มขึ้นเพียงเล็กน้อย
 
 *:ELEM_P_43
-I:[43]
-S:Let your compiler do the simple optimizations.
+I:[43] คอมไพเลอร์และ JIT ยุคใหม่เก่งปรับจูนระดับย่อย (เช่น inlining หรือ bit-shift)
+ :การเขียน code ให้ตรงไปตรงมาช่วยให้เครื่องวิเคราะห์และเร่งความเร็วได้ดีกว่าคนฝืนทำเอง
+S:ปล่อยให้คอมไพเลอร์จัดการปรับแต่งความเร็วพื้นฐานแทนเรา
 
 *:ELEM_P_44
 I:[44]
