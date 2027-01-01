@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 46/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 48/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2968,12 +2968,14 @@ I:[46] ความซับซ้อนที่เพิ่มเข้าม�
 S:จงทำให้เรียบง่าย เพื่อให้ทำงานเร็วขึ้น
 
 *:ELEM_P_47
-I:[47]
-S:Don't diddle code to make it faster -- find a better algorithm.
+I:[47] การปรับแก้ code จุกจิกในลูป O(N^2) อาจช่วยให้เร็วขึ้นแค่ไม่กี่เปอร์เซ็นต์
+ :แต่การเปลี่ยน algorithm (เช่น O(N log N) หรือใช้ HashMap) เร็วขึ้นแบบก้าวกระโดด
+S:อย่ามัวแต่ปรับแก้ code จุกจิกเพื่อให้เร็วขึ้น จงหา algorithm ที่ดีกว่า
 
 *:ELEM_P_48
-I:[48]
-S:Instrument your programs.  Measure before making efficiency changes.
+I:[48] Instrument คือการติดตัววัดผล (เช่น Profiler, Metrics, Tracing) เพื่อหาคอขวดจริง
+ :อย่าเดาเอาเองว่าจุดไหนช้า ต้องวัดผลให้เห็นตัวเลขก่อนลงมือปรับจูนประสิทธิภาพทุกครั้ง
+S:จงติดตัววัดผลให้โปรแกรม และวัดผลก่อนลงมือแก้เพื่อ efficiency
 
 *:ELEM_P_49
 I:[49]
