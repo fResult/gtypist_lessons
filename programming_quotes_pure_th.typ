@@ -24,7 +24,7 @@ M:"The Programming Quotes series contains the following lessons"
  :SW_ENG_3      "Software Engineering #3        Just like that, from above"
  :SW_ENG_4      "Software Engineering #4        Just like that, from above"
  :OPTMZ_1       "Optimization                   Concerning Performance and optimization"
- :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 45/56]"
+ :ELEM_PRG      "Elements of Programming Style  Lessons from legendary 1974 book [translated 46/56]"
  :UNIX_PRG      "The Art of Unix Programming    Quotes from another legendary book"
  :LISP          "Lisp and FP                    Lisp and Functional Programming"
  :LISP_2        "Lisp and FP #2                 Continuation of the above"
@@ -2963,8 +2963,10 @@ I:[45] การแยก if ดักเคสพิเศษทั้งที
 S:จงตรวจสอบให้แน่ใจว่า กรณีพิเศษที่แยกไว้ เป็นกรณีพิเศษจริงๆ
 
 *:ELEM_P_46
-I:[46]
-S:Keep it simple to make it faster.
+I:[46] ความซับซ้อนที่เพิ่มเข้ามาเพื่อหวังให้เร็ว มักสร้างงานแฝงและเงื่อนไขเกินจำเป็น
+ :ส่วน code ที่เรียบง่ายมีขั้นตอนน้อยกว่า ช่วยให้ CPU และ Compiler เร่งความเร็วได้ดีกว่า
+S:จงทำให้เรียบง่าย เพื่อให้ทำงานเร็วขึ้น
+
 
 *:ELEM_P_47
 I:[47]
